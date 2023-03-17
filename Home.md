@@ -1,1 +1,4 @@
-Welcome to the QuranApp wiki! Check out the [roadmap](Roadmap).
+Welcome to the QuranApp wiki!
+
+- [Roadmap](Roadmap)
+- [FAQ](FAQ)
