@@ -75,7 +75,7 @@ Confirm the changes.
 <details>
 <summary>Available to download:</summary>
 <br>
-Currently the translation for QuranApp is available in 10 different languages including:<br>
+Currently the translation for QuranApp is available in 11 different languages including:<br>
 <br>
 
 1- English [8 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
@@ -94,7 +94,7 @@ Currently the translation for QuranApp is available in 10 different languages in
 <br>
 8- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
 <br>
-9- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru)`NEW`
+9- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru)  `NEW`
 <br>
 10- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
 <br>
