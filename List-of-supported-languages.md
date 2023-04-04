@@ -29,7 +29,7 @@
 <br>
 13- Turkish (Türkçe)
 <br>
-13- Urdu (اردو)
+14- Urdu (اردو)
 
 <details>
 <summary>Changing the app language</summary>
@@ -94,9 +94,11 @@ Currently the translation for QuranApp is available in 10 different languages in
 <br>
 8- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
 <br>
-9- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
+9- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru)`NEW`
 <br>
-10- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
+10- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
+<br>
+11- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
 </details>
 
 
