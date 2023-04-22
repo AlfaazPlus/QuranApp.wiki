@@ -1,13 +1,13 @@
-The app is planned to have following features, Inshaa Allah. You are free to start development on these ideas/suggestions or improve the existing codebase. Kindly visit [CONTRIBUTING.md](/CONTRIBUTING.md) to get started.
+The app is planned to have following features, InshaaAllah. You are free to start development on these ideas/suggestions or improve the existing codebase. Kindly visit [CONTRIBUTING.md](https://github.com/AlfaazPlus/QuranApp/blob/master/CONTRIBUTING.md) to get started.
 
 > 🟡 Indicates that work has been started and is in progress.
 > 
 > ✅ Indicates that work has been finished.
 
 ### Minor features
-- Advanced filters on [QuranIndexPage](/repo_assets/screenshots/screenshot2.jpg?raw=true).
+- Advanced filters on [QuranIndexPage](https://raw.githubusercontent.com/AlfaazPlus/QuranApp/master/repo_assets/screenshots/screenshot2.jpg?raw=true).
 - Add a page to list dua for certain conditions, ex- depression etc. 🟡
-- Add a page to list solutions from the Qur'an such as rullings on certain issues. 🟡
+- Add a page to list solutions from the Qur'an such as rulings on certain issues. 🟡
 
 ### Major features
 - King Fahd Quran Printing Complex fonts. ✅
