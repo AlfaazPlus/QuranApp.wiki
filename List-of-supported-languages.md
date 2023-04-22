@@ -21,14 +21,12 @@ QuranApp offers several languages for the app user interface with many translati
 <details>
 <summary>Changing the app language</summary>
 
-You can change the app language using following steps:
+> You can change the app language with following steps:
+
 1. Click on the `Menu` icon in the top right corner of the app. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757825-9f58c382-5103-4fd1-9a71-bc5e8eea3bcd.png" height=350/></details>
 2. Click on `Settings`. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757868-564cbf87-4a6a-4ddd-b7f1-358b6ab79e32.png" height=350/></details>
-
 3. Under `app settings`, click on the `App Language` option. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757888-94bfd307-ad7c-4f7b-a4dc-0ccaad2188a2.png" height=350/></details>
-
 4. Select the language you want to use. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757901-7e2c1b76-98ee-4f7d-a8dd-c293efdba55c.jpg" height=350/></details>
-
 5. Click on the check Icon on the top right corner. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757912-1701835a-c03c-4e9e-962f-ec26ed23357f.png" height=350/></details>
 
 </details>
@@ -36,7 +34,6 @@ You can change the app language using following steps:
 ***
 
 #### Translations to understand the book of Allah Qur'an Al Karim:
-
 <details>
 <summary>Preinstalled</summary>
 
@@ -47,7 +44,8 @@ You can change the app language using following steps:
 <details>
 <summary>Available translation to download:</summary>
 
-Currently the translation for QuranApp is available in 13 different languages including:<br>
+> Currently the translation for QuranApp is available in 13 different languages including:<br>
+
 - English [9 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
 - Bengali [1 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/bn)
 - German [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/de) `NEW`
