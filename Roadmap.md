@@ -6,8 +6,8 @@ The app is planned to have following features, Inshaa Allah. You are free to sta
 
 ### Minor features
 - Advanced filters on [QuranIndexPage](/repo_assets/screenshots/screenshot2.jpg?raw=true).
-- Add a page to list dua for certain conditions, ex- depression etc.
-- Add a page to list solutions from the Qur'an such as rullings on certain issues.
+- Add a page to list dua for certain conditions, ex- depression etc. 🟡
+- Add a page to list solutions from the Qur'an such as rullings on certain issues. 🟡
 
 ### Major features
 - King Fahd Quran Printing Complex fonts. ✅
