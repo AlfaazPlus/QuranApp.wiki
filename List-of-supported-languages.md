@@ -17,19 +17,21 @@
 <br>
 7- French (Français)
 <br>
-8- Hindi (हिन्दी)
+8- Gujarati (ગુજરાતી)
 <br>
-9- Indonesian (Bahasa Indonesia)
+9- Hindi (हिन्दी)
 <br>
-10- Italian (Italiano)
+10- Indonesian (Bahasa Indonesia)
 <br>
-11- Malayalam (മലയാളം)
+11- Italian (Italiano)
 <br>
-12- Portuguese (Português)
+12- Malayalam (മലയാളം)
 <br>
-13- Turkish (Türkçe)
+13- Portuguese (Português)
 <br>
-14- Urdu (اردو)
+14- Turkish (Türkçe)
+<br>
+15- Urdu (اردو)
 
 <details>
 <summary>Changing the app language</summary>
@@ -39,28 +41,26 @@ You can change the app language using following steps:
 <br>
 
 
-[Step 1:](https://user-images.githubusercontent.com/3160786/229383426-9acf8f09-aa96-48fb-bca7-a43f3ac75517.png)
+[Step 1:](https://user-images.githubusercontent.com/3160786/233757825-9f58c382-5103-4fd1-9a71-bc5e8eea3bcd.png)
 Click on the Menu icon in the top right corner of the app.
 <br>
 
-[Step 2:](https://user-images.githubusercontent.com/3160786/229383623-fddb367c-8378-4086-854e-338832313139.png)
+[Step 2:](https://user-images.githubusercontent.com/3160786/233757868-564cbf87-4a6a-4ddd-b7f1-358b6ab79e32.png)
 Click on Settings.
 <br>
 
-[Step 3:](https://user-images.githubusercontent.com/3160786/229383641-4b12600a-19d4-453f-bd36-d9e75189ca18.png)
+[Step 3:](https://user-images.githubusercontent.com/3160786/233757888-94bfd307-ad7c-4f7b-a4dc-0ccaad2188a2.png)
 Under app settings, click on the App Language option.
 <br>
 
-[Step 4:](https://user-images.githubusercontent.com/3160786/229383651-feebdb76-bf43-4f73-a726-6b6669cc54e3.png)
+[Step 4:](https://user-images.githubusercontent.com/3160786/233757901-7e2c1b76-98ee-4f7d-a8dd-c293efdba55c.jpg)
 Select the language you want to use.
 <br>
 
-[Step 5:](https://user-images.githubusercontent.com/3160786/229383662-6bfef17a-c9e5-4e09-ba57-08427552ca2f.png)
+[Step 5:](https://user-images.githubusercontent.com/3160786/233757912-1701835a-c03c-4e9e-962f-ec26ed23357f.png)
 Click on the Check Icon on the top right corner.
 <br>
 
-[Step 6:](https://user-images.githubusercontent.com/3160786/229383671-9fe63ea6-a27d-49a4-b4ca-bde1047dc18b.png)
-Confirm the changes.
 </details>
 
 ***
@@ -73,12 +73,12 @@ Confirm the changes.
 2- Urdu (مولانا محمد جوناگڑھی) 
 
 <details>
-<summary>Available to download:</summary>
+<summary>Available translation to download:</summary>
 <br>
-Currently the translation for QuranApp is available in 11 different languages including:<br>
+Currently the translation for QuranApp is available in 13 different languages including:<br>
 <br>
 
-1- English [8 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
+1- English [9 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
 <br>
 2- Bengali [1 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/bn)
 <br>
@@ -88,17 +88,21 @@ Currently the translation for QuranApp is available in 11 different languages in
 <br>
 5- French [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/fr) `NEW`
 <br>
-6- Hindi [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/hi)
+6- Gujarati [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/gu) `NEW`
 <br>
-7- Indonesian [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/in)
+7- Hindi [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/hi)
 <br>
-8- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
+8- Indonesian [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/in)
 <br>
-9- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru)  `NEW`
+9- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
 <br>
-10- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
+10- Malayalam [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ml) `NEW`
 <br>
-11- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
+11- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru) `NEW`
+<br>
+12- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
+<br>
+13- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
 </details>
 
 
