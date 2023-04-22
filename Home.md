@@ -13,4 +13,3 @@
 ### Other
 - [Contributing](https://github.com/AlfaazPlus/QuranApp/blob/master/CONTRIBUTING.md)
 - [Roadmap](Roadmap)
-- [FAQ](FAQ)
