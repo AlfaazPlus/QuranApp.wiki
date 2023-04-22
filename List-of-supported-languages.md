@@ -20,7 +20,7 @@ QuranApp offers several languages for the app user interface with many translati
 
 <details>
 <summary>Changing the app language</summary>
-
+<br>
 > You can change the app language with following steps:
 
 1. Click on the `Menu` icon in the top right corner of the app. <details><summary>🖼️</summary><img src="https://user-images.githubusercontent.com/3160786/233757825-9f58c382-5103-4fd1-9a71-bc5e8eea3bcd.png" height=350/></details>
@@ -36,13 +36,14 @@ QuranApp offers several languages for the app user interface with many translati
 #### Translations to understand the book of Allah Qur'an Al Karim:
 <details>
 <summary>Preinstalled</summary>
-
+<br>
 - English (Sahih International, The Clear Quran)
 - Urdu (مولانا محمد جوناگڑھی)
 </details>
 
 <details>
 <summary>Available translation to download:</summary>
+<br>
 
 > Currently the translation for QuranApp is available in 13 different languages including:<br>
 
