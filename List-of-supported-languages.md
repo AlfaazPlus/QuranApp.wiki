@@ -1,37 +1,22 @@
-
-### QuranApp offers several languages for the app user interface with many translations, tafsirs in the following languages:
+QuranApp offers several languages for the app user interface with many translations, tafsirs in the following languages:
 
 #### App UI:
 
-1- Arabic (العربیة)
-<br>
-2- Bengali (বাংলা)
-<br>
-3- Kurdish (کوردی)
-<br>
-4- German (Deutsch)
-<br>
-5- Spanish (Español)
-<br>
-6- Persian (فارسی)
-<br>
-7- French (Français)
-<br>
-8- Gujarati (ગુજરાતી)
-<br>
-9- Hindi (हिन्दी)
-<br>
-10- Indonesian (Bahasa Indonesia)
-<br>
-11- Italian (Italiano)
-<br>
-12- Malayalam (മലയാളം)
-<br>
-13- Portuguese (Português)
-<br>
-14- Turkish (Türkçe)
-<br>
-15- Urdu (اردو)
+1. Arabic (العربیة)
+2. Bengali (বাংলা)
+3. French (Français)
+4. German (Deutsch)
+5. Gujarati (ગુજરાતી)
+6. Hindi (हिन्दी)
+7. Indonesian (Bahasa Indonesia)
+8. Italian (Italiano)
+9. Kurdish (کوردی)
+10. Malayalam (മലയാളം)
+11. Persian (فارسی)
+12. Portuguese (Português)
+13. Spanish (Español)
+14. Turkish (Türkçe)
+15. Urdu (اردو)
 
 <details>
 <summary>Changing the app language</summary>
@@ -39,7 +24,6 @@
 
 You can change the app language using following steps:
 <br>
-
 
 [Step 1:](https://user-images.githubusercontent.com/3160786/233757825-9f58c382-5103-4fd1-9a71-bc5e8eea3bcd.png)
 Click on the Menu icon in the top right corner of the app.
@@ -64,58 +48,40 @@ Click on the Check Icon on the top right corner.
 </details>
 
 ***
+
 #### Translations to understand the book of Allah Qur'an Al Karim:
 
-* Preinstalled:
+<details>
+<summary>Preinstalled</summary>
 
-1- English (Sahih International, The Clear Quran)
-<br>
-2- Urdu (مولانا محمد جوناگڑھی) 
+- English (Sahih International, The Clear Quran)
+- Urdu (مولانا محمد جوناگڑھی)
+</details>
 
 <details>
 <summary>Available translation to download:</summary>
-<br>
+
 Currently the translation for QuranApp is available in 13 different languages including:<br>
-<br>
-
-1- English [9 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
-<br>
-2- Bengali [1 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/bn)
-<br>
-3- German [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/de) `NEW`
-<br>
-4- Persian [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/fa)
-<br>
-5- French [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/fr) `NEW`
-<br>
-6- Gujarati [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/gu) `NEW`
-<br>
-7- Hindi [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/hi)
-<br>
-8- Indonesian [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/in)
-<br>
-9- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
-<br>
-10- Malayalam [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ml) `NEW`
-<br>
-11- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru) `NEW`
-<br>
-12- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
-<br>
-13- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
+- English [9 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/en)
+- Bengali [1 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/bn)
+- German [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/de) `NEW`
+- Persian [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/fa)
+- French [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/fr) `NEW`
+- Gujarati [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/gu) `NEW`
+- Hindi [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/hi)
+- Indonesian [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/in)
+- Kurdish [1 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ku)
+- Malayalam [2 item](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ml) `NEW`
+- Russian [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ru) `NEW`
+- Turkish [2 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/tr) `NEW`
+- Urdu [3 items](https://github.com/AlfaazPlus/QuranApp/tree/master/inventory/translations/ur)
 </details>
-
 
 ***
 
 #### Tafsirs to explain the meaning of the Qur'an verse by verse: `NEW`
-
-1- Arabic (ابن کثیر)
-<br>
-2- English (Tafsir Ibn Kathir)
-<br>
-3- Urdu (تفسیر ابن کثیر , تفسیر بیان القرآن)
-<br>
-4- Bengali (তাফসির ইবনে কাছের রহ)
-<br>
-5- Kurdish (تەفسیری ڕێبەر)
+- Arabic (ابن کثیر)
+- English (Tafsir Ibn Kathir)
+- Urdu (تفسیر ابن کثیر , تفسیر بیان القرآن)
+- Bengali (তাফসির ইবনে কাছের রহ)
+- Kurdish (تەفسیری ڕێبەر)
