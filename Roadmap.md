@@ -6,8 +6,8 @@ The app is planned to have following features, InshaaAllah. You are free to star
 
 ### Minor features
 - Advanced filters on [QuranIndexPage](https://raw.githubusercontent.com/AlfaazPlus/QuranApp/master/repo_assets/screenshots/screenshot2.jpg?raw=true).
-- Add a page to list dua for certain conditions, ex- depression etc. 🟡
-- Add a page to list solutions from the Qur'an such as rulings on certain issues. 🟡
+- Add a page to list dua for certain conditions, ex- depression etc. ✅
+- Add a page to list solutions from the Qur'an. ✅
 
 ### Major features
 - King Fahd Quran Printing Complex fonts. ✅
