@@ -15,9 +15,11 @@ QuranApp offers several Quran recitations as well as translations for listening.
 10. Muhammad Ayyoub
 11. Nasser Al Qatami
 12. Saad Al-Ghamdi
-13. Saud Al-Shuraim
-14. Yasser ad-Dussary
-15. Yasin al-Jazaery
+13. Sahl Yassin
+14. Saud Al-Shuraim
+15. Yasser ad-Dussary
+16. Yasser Salamah
+17. Yasin al-Jazaery
 ***
 ### Available Quran Translation Audio `NEW`
 > QuranApp has following audio translations to understand the Book of Allah:
