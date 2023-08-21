@@ -3,6 +3,7 @@ QuranApp offers several languages for the app user interface with many translati
 ### App UI:
 1. Arabic (العربیة)
 2. Bengali (বাংলা)
+3. Filipino (Wikang Filipino)
 3. French (Français)
 4. German (Deutsch)
 5. Gujarati (ગુજરાતી)
